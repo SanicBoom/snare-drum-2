@@ -1,0 +1,32 @@
+{
+  "name": "snare-drum-2",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "hitns_v2_rr1": "Snare3M_HitNS_v2_rr1_Mid.wav",
+    "hitns_v2_rr2": "Snare3M_HitNS_v2_rr2_Mid.wav",
+    "hitns_v4_rr1": "Snare3M_HitNS_v4_rr1_Mid.wav",
+    "hitns_v4_rr2": "Snare3M_HitNS_v4_rr2_Mid.wav",
+    "hitns_v5_rr1": "Snare3M_HitNS_v5_rr1_Mid.wav",
+    "hitns_v5_rr2": "Snare3M_HitNS_v5_rr2_Mid.wav",
+    "hitsn_v2_rr1": "Snare3M_HitSN_v2_rr1_Mid.wav",
+    "hitsn_v2_rr2": "Snare3M_HitSN_v2_rr2_Mid.wav",
+    "hitsn_v3_rr1": "Snare3M_HitSN_v3_rr1_Mid.wav",
+    "hitsn_v3_rr2": "Snare3M_HitSN_v3_rr2_Mid.wav",
+    "hitsn_v4_rr1": "Snare3M_HitSN_v4_rr1_Mid.wav",
+    "hitsn_v4_rr2": "Snare3M_HitSN_v4_rr2_Mid.wav",
+    "hitsn_v5_rr1": "Snare3M_HitSN_v5_rr1_Mid.wav",
+    "hitsn_v5_rr2": "Snare3M_HitSN_v5_rr2_Mid.wav",
+    "rollns_v3_rr1": "Snare3M_rollNS_v3_rr1_Mid.wav",
+    "rollns_v4_rr1": "Snare3M_rollNS_v4_rr1_Mid.wav",
+    "rollsn_v3_rr1": "Snare3M_rollSN_v3_rr1_Mid.wav",
+    "rollsn_v4_rr1": "Snare3M_rollSN_v4_rr1_Mid.wav",
+    "stick_v3_rr1": "Snare3M_stick_v3_rr1_Mid.wav",
+    "stick_v3_rr2": "Snare3M_stick_v3_rr2_Mid.wav",
+    "taps_v4_rr1": "Snare3M_taps_v4_rr1_Mid.wav",
+    "taps_v4_rr2": "Snare3M_taps_v4_rr2_Mid.wav",
+    "xstick_v2_rr1": "Snare3M_Xstick_v2_rr1_Mid.wav",
+    "xstick_v2_rr2": "Snare3M_Xstick_v2_rr2_Mid.wav"
+  }
+}
